@@ -1,0 +1,17 @@
+# Node
+*.log
+*.log.*
+node_modules
+
+out/
+dist/*.zip
+/code.js
+.tmp/
+.claude/
+.vscode/
+
+
+# Build output (the importable build is in dist/)
+/ui.js
+/types.js
+/ui.html
