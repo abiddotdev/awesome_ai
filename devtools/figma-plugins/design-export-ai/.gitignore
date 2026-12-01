@@ -10,3 +10,8 @@ dist/*.zip
 .claude/
 .vscode/
 
+
+# Build output (the importable build is in dist/)
+/ui.js
+/types.js
+/ui.html
